@@ -1,0 +1,19 @@
+# Node modules
+**/node_modules/
+**/dist/
+**/.next/
+**/.turbo/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# Mac and system files
+.DS_Store
+
+# Docker artifacts
+**/data/
